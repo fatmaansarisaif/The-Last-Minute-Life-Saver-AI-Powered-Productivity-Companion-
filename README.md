@@ -31,7 +31,7 @@ JSON Format Required:
 ]
 """
 
-# Session state initialize karna taaki ticks memory mein rahein
+# Session state initialization:
 if "tasks_data" not in st.session_state:
     st.session_state.tasks_data = None
 
